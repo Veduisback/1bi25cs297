@@ -3,6 +3,7 @@ stage 1 configuration
 git config --global user.name "veduisback"
 git config --global user.email "veduisback@gmail.com"
 git config --list
+git config --global --unset user.gmail
 
 the email and username should appear in terminal
 
