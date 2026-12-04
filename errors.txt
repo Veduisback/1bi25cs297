@@ -1,0 +1,9 @@
+web3@web3-VirtualBox:~/veduisback$ ssh -G github.com | grep -E '^(hostname|user|port|identityfile) '
+user git
+hostname github.com
+port 22
+identityfile ~/.ssh/id_ed25519
+web3@web3-VirtualBox:~/veduisback$ getent hosts github.com
+4.187.247.160   github.com
+web3@web3-VirtualBox:~/veduisback$ ssh -T git@github.com
+ssh: connect to host github.com port 22: Connection timed out
