@@ -1,14 +1,18 @@
-rm ~/.ssh/id_ed25519.pub
-rm ~/.ssh/id_ed25519.pub
+stage 1 configuration
+
+git config --global user.name "veduisback"
+git config --global user.email "veduisback@gmail.com"
+git config --list
+
+the email and username should appear in terminal
+
+stage 2 key generation
+
 ssh-keygen -t ed25519 -C "veduisback"
-
-gedit key
-
 cat ~/.ssh/id_ed25519.pub
 
-put the key inside the web
+copy the code and add it to github ssh portal 
 
+stage 3 final verification
+git remote -v
 ssh -T git@github.com
-
-git config --global --unset user.gmail
-
